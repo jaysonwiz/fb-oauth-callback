@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Facebook OAuth Callback</title>
+  </head>
+  <body>
+    <h2>Facebook OAuth Callback</h2>
+    <p>Check your browser console for the token.</p>
+    <script>
+      // Token will appear in URL fragment (#access_token=...)
+      console.log("Facebook OAuth response:", window.location.hash);
+      alert("Check console for access token!");
+    </script>
+  </body>
+</html>
